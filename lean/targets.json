@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-182246-4639-LeeLimNevoConjecture41D4",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(K\\) be a finite abstract simplicial complex such that the full graded integral cohomology ring of its geometric realization is isomorphic to that of the four-torus \\(T^4=(S^1)^4\\), namely \\(H^*(K;\\mathbb Z)\\cong \\bigwedge_{\\mathbb Z}(\\mathbb Z^4)\\), with the four exterior generators of degree one. Prove that \\(|V(K)|\\ge 31\\).",
+          "title": "The 31-vertex lower bound for complexes with the full cohomology ring of the four-torus",
+          "value": "A proof would establish the exact minimum of 31 vertices for all finite simplicial complexes with the integral cohomology ring of the four-torus. It would imply vertex minimality of the known 31-vertex triangulation of the four-torus."
+        },
+        "zh": {
+          "statement": "设 \\(K\\) 是有限抽象单纯复形，其几何实现的完整分次整系数上同调环与四维环面 \\(T^4=(S^1)^4\\) 的上同调环同构，即 \\(H^*(K;\\mathbb Z)\\cong \\bigwedge_{\\mathbb Z}(\\mathbb Z^4)\\)，四个外代数生成元均为一次。证明 \\(|V(K)|\\ge 31\\)。",
+          "title": "具有四维环面完整上同调环的复形的 31 顶点下界",
+          "value": "证明该命题将确定完整四维环面整系数上同调环的任意有限单纯复形的最小顶点数恰为 31，并推出已知 31 顶点四维环面三角剖分的顶点最小性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Seunghun Lee",
+          "Geunho Lim",
+          "Eran Nevo"
+        ],
+        "locator": "§4, Conjecture 4.1, “Suppose that K is a simplicial complex whose cohomology ring is isomorphic to the cohomology ring of T^d. Then K has at least 2^{d+1}-1 vertices.” Specialization d = 4.",
+        "path": "README.md",
+        "prior_credit": "Lee–Lim–Nevo propose the general cohomology-ring conjecture as an approach to vertex minimality of torus triangulations. The cited Kühnel–Lassmann construction gives a 31-vertex example. The fixed Trureturing dossier records a written lower bound of 23 vertices for a nonzero rational fourfold degree-one cup product. It explicitly leaves the 31-vertex full-ring bound open. The later exclusions at the 23-vertex endpoint cover particular detector branches. The fixed dossier refers to complete proof and certificate records for the lower bound and says Lean formalization is a subsequent task.",
+        "revision": "73c31b44b8159405f97610526fbd85709dbb5d25",
+        "sha256": "2fd65c690aa13ac4a2241d9f22b46ed17f580d8ee53f96f647623232e67ab334"
+      },
+      "state": "preparing",
+      "target_digest": "31b5c921fbb44d9adf946fdd5316389fc158cdb90aaab120ebac2a1406516e9a"
+    }
+  }
 }
